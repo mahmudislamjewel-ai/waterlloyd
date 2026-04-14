@@ -1,0 +1,6 @@
+{
+  "name": "Water Quality Monitoring System",
+  "description": "A 3-layer architecture IoT prototype for monitoring water quality using an ESP32, Node.js backend, and React frontend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
